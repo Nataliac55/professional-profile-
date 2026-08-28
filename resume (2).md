@@ -10,6 +10,7 @@ Result-driven Business Administration student with a focus on [Data Analytics / 
 * **Major:** [e.g., Global Management]
 * **Relevant Coursework:** Data Analytics for Business, Business Calculas, Managing Complex enviorments 
 
+## Technical Skills
 * **Data & Analytics:** Python (Pandas, NumPy, Seaborn), SQL, Tableau, MS Excel (Advanced)
 * **Tools & Frameworks:** Git, GitHub, Claude/LLM Prompt Engineering, VS Code
 
