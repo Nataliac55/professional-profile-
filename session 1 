@@ -1,0 +1,5 @@
+The question — one sentence, with a comparison in it
+The dataset — source, URL, license, date you retrieved it, and file size
+The grain — "one row is one ___", and the row count vs. unique-key count that proves it
+The comparison — which column you'll split by, which you'll measure
+Why either answer is interesting — one sentence each for what it means if you find the effect and what it means if you don't
